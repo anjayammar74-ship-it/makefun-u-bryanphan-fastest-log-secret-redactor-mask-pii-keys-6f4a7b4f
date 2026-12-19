@@ -1,5 +1,11 @@
 # Log Secret Redactor
 
+![make.fun](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f.svg)
+![rank](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/anjayammar74-ship-it/makefun-u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/anjayammar74-ship-it/makefun-u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/reward.svg)
+
+Bounty: https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f
+
 Node entry (`main.ts`) for the make.fun "Fastest Log Secret Redactor:
 Mask PII & Keys" bounty. Reads the single `/input/<id>.in` log and
 writes `/output/<id>.out` with, in order, API keys replaced by
